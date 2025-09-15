@@ -19,7 +19,7 @@ vpc_data_cidr       = "10.1.0.0/16"
 availability_zones  = ["ca-central-1a", "ca-central-1b"]
 
 # -----------------------------------------------------------------------------
-# CONFIGURACIÓN DE INSTANCIAS EC2 (OPTIMIZADO PARA COSTOS)
+# CONFIGURACIÓN DE INSTANCIAS EC2
 # -----------------------------------------------------------------------------
 instance_type = "t3.small"
 key_name      = "promarketing-key"
@@ -50,7 +50,7 @@ db_engine_version     = "15.5"
 db_password           = "PromarketingCasino2024!"
 
 # -----------------------------------------------------------------------------
-# CONFIGURACIÓN DE REDIS (OPTIMIZADO PARA COSTOS)
+# CONFIGURACIÓN DE REDIS
 # -----------------------------------------------------------------------------
 redis_node_type  = "cache.t3.micro"
 redis_auth_token = "RedisAuthToken2024!"
@@ -92,7 +92,7 @@ app_jwt_secret = "JWTSecret2024!"
 app_encryption_key = "EncryptionKey2024!"
 
 # -----------------------------------------------------------------------------
-# CONFIGURACIÓN DE MONITOREO (OPTIMIZADO PARA COSTOS)
+# CONFIGURACIÓN DE MONITOREO
 # -----------------------------------------------------------------------------
 alert_email = "latnok.cristian@gmail.com"  # Correo para Alertamiento
 
